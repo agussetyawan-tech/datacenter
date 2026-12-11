@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Data Center Statistika Unpad</string>
+    <string name="error_title">Gagal Memuat Halaman</string>
+    <string name="error_message">Periksa koneksi internet Anda atau pastikan server Data Center Statistika Unpad sedang aktif.</string>
+    <string name="retry_button">Coba Lagi</string>
+</resources>

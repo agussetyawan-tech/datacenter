@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DataCenterUnpad" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/unpad_navy</item>
+        <item name="colorPrimaryVariant">@color/unpad_navy</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/unpad_gold</item>
+        <item name="android:statusBarColor">@color/unpad_navy</item>
+    </style>
+</resources>
